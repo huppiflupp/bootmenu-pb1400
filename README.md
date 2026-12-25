@@ -20,6 +20,16 @@ own machine.
 | `install.py` | puts the menu and boot files into a disk **image** that already has the text menu |
 | `aros-partition.py`, `os2-partition.py` | add a partition for AROS or OS/2 to an image |
 
+## On the real machine
+
+<p>
+<img src="photos/menu.jpg" width="330" alt="The boot menu on a PowerBook 1400cs/133, NetBSD starts in 6 seconds">
+<img src="photos/starting-os2.jpg" width="330" alt="Starting OS/2 Warp: stage 2 shows its register values below the pictograms">
+</p>
+
+The photos show the owner's private set of pictograms. The logos in them belong to their owners and are not part of this repository;
+what you build here looks like the screenshot at the top.
+
 ## Building
 
 Needs Podman, Python 3 with Pillow, the Open Sans fonts, hfsutils, and a container image with `powerpc-linux-gnu` binutils:
